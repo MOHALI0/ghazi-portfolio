@@ -1,0 +1,297 @@
+{
+  "identity": {
+    "name": "Ghazi Amer Al Sedran",
+    "arabicName": "غازي عامر ال سدران",
+    "monogram": "GA",
+    "headline": "Computer Networks Student at Najran University | Interested in Networking, Cloud Computing & Cybersecurity",
+    "tagline": "Designing reliable network topologies, exploring cloud architectures, and building consent-driven digital systems.",
+    "bio": "Computer Networks student with a solid foundation in networking fundamentals, including TCP/IP, routing and switching. Experienced in building and simulating networks using Cisco Packet Tracer. Highly motivated to develop technical skills and pursue a professional career in networking and IT.",
+    "university": "Najran University",
+    "degree": "Computer Networks Student",
+    "location": "Najran, Saudi Arabia",
+    "phone": "0533544402",
+    "linkedinUrl": "https://www.linkedin.com/in/ghazi-al-sedran-89b731326/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3Bl6NXU4xoSDeLsmEHS3%2FeDg%3D%3D"
+  },
+  "competencyPillars": [
+    {
+      "id": "networking",
+      "badge": "CORE FOUNDATION",
+      "title": "Networking Fundamentals",
+      "summary": "Solid command of core internetworking layers, addressing schemes, and campus switching & routing protocols.",
+      "skills": [
+        "TCP/IP Protocol Suite",
+        "IPv4 / IPv6 Subnetting & VLSM",
+        "Routing & Switching (OSPF, Static)",
+        "VLANs & 802.1Q Trunking",
+        "Inter-VLAN Routing",
+        "DHCP, DNS & NAT / PAT"
+      ]
+    },
+    {
+      "id": "simulation",
+      "badge": "HANDS-ON LABS",
+      "title": "Network Simulation & Troubleshooting",
+      "summary": "Experienced in architecting, configuring, and verifying multi-segment networks inside Cisco Packet Tracer.",
+      "skills": [
+        "Cisco Packet Tracer Topologies",
+        "Cisco IOS CLI Configuration",
+        "Standard & Extended ACLs",
+        "Port Security & STP Basics",
+        "End-to-End Connectivity Testing",
+        "Packet Flow & Latency Inspection"
+      ]
+    },
+    {
+      "id": "cloud-security",
+      "badge": "STRATEGIC FOCUS",
+      "title": "Cloud Computing, Cybersecurity & IT",
+      "summary": "Bridging foundational network engineering with cloud architecture, perimeter security, and privacy-first systems.",
+      "skills": [
+        "Cloud VPC & Subnet Architecture",
+        "Perimeter Defense & Segmentation",
+        "Zero-Trust & Least-Privilege Access",
+        "Consent-Based Data Privacy",
+        "IT Infrastructure Support",
+        "Cross-Functional System Design"
+      ]
+    }
+  ],
+  "featuredProject": {
+    "id": "smart-financial-identity",
+    "title": "Smart Financial Identity",
+    "arabicTitle": "الهوية المالية الذكية",
+    "subtitle": "Unified Digital Financial Profile Powered by Open Banking & AI",
+    "liveDemoUrl": "https://unified-system-raqamat.netlify.app/dashboard",
+    "assetFolder": "raqamat/",
+    "event": {
+      "name": "Amad Hackathon",
+      "arabicName": "هاكاثون أمد",
+      "organizers": "Tuwaiq Academy & Alinma Bank",
+      "arabicOrganizers": "أكاديمية طويق ومصرف الإنماء",
+      "year": "2026"
+    },
+    "team": {
+      "name": "Team Raqmat",
+      "arabicName": "فريق رقمات",
+      "members": [
+        { "name": "Mohammed Ali Al Sedran", "arabicName": "محمد علي ال سدران", "isOwner": false },
+        { "name": "Ghazi Al Sedran", "arabicName": "غازي ال سدران", "isOwner": true },
+        { "name": "Abdulmanea Al Saad", "arabicName": "عبدالمانع ال سعد", "isOwner": false },
+        { "name": "Mohsen Manea Al Zulaiq", "arabicName": "محسن مانع ال زليق", "isOwner": false }
+      ]
+    },
+    "problem": "Traditional banking services require repetitive data entry and multiple verification steps, lengthening the customer journey and limiting a bank's ability to make fast, accurate decisions.",
+    "solution": "A unified digital financial identity platform built with customer consent that combines Open Banking and AI to consolidate customer data, streamline onboarding and procedures, and deliver tailored insights across bank departments (Sales, Marketing, Risk Management, and Fraud & Anti-Money Laundering / AML) while preserving data privacy and security.",
+    "researchAlignment": "Informed by surveys of bank customers and employees as well as input from financial domain specialists to address real-world banking challenges—simplifying the customer journey, unifying records, and accelerating departmental decision-making.",
+    "dataSources": [
+      {
+        "title": "Customer-Provided Data",
+        "detail": "Direct onboarding attributes, declared income profiles, and verified customer inputs."
+      },
+      {
+        "title": "Consent-Shared Bank Data",
+        "detail": "Banking account feeds and transaction histories shared strictly with explicit customer consent."
+      },
+      {
+        "title": "Authorized Credit Data (SIMAH / سمة)",
+        "detail": "Credit rating and obligation records integrated via authorized channels such as SIMAH when permitted."
+      },
+      {
+        "title": "AI-Generated Analytical Data",
+        "detail": "Derived financial health indicators, behavioral metrics, and risk projections produced by AI models."
+      }
+    ],
+    "dataProcessing": [
+      {
+        "step": "01",
+        "title": "Completeness & Accuracy Validation",
+        "detail": "Verifying data integrity and catching missing or inconsistent financial entries at ingestion."
+      },
+      {
+        "step": "02",
+        "title": "Deduplication & Pruning",
+        "detail": "Removing duplicate fields and unnecessary records across fragmented bank submissions."
+      },
+      {
+        "step": "03",
+        "title": "Format Standardization",
+        "detail": "Normalizing heterogeneous banking and credit schemas into one unified financial profile model."
+      },
+      {
+        "step": "04",
+        "title": "AI Analytics Preparation",
+        "detail": "Categorizing and structuring features so AI modules can extract actionable departmental indicators."
+      }
+    ],
+    "challengesAndNeeds": {
+      "challenge": "Restricted access to real financial data due to privacy regulations, customer consent policies, external banking/entity integrations, and regulatory compliance—requiring representative mock/test data during the prototype phase.",
+      "futureNeed": "Access to anonymized or sandbox test datasets to rigorously evaluate platform resilience, improve analytical accuracy, and refine smart AI recommendations per banking unit."
+    },
+    "departmentViews": [
+      {
+        "role": "Unified Financial Profile",
+        "focus": "Income, obligations, credit rating (e.g., 85/100 financial health index), and risk level in one view."
+      },
+      {
+        "role": "Sales Department",
+        "focus": "Eligible product matching, conversion funnel tracking, and fast-track financing qualification."
+      },
+      {
+        "role": "Marketing Department",
+        "focus": "Behavioral expenditure analysis and personalized offer targeting based on real financial capacity."
+      },
+      {
+        "role": "Compliance, Risk & AML",
+        "focus": "Activity heatmaps, fraud probability monitoring, anomaly timelines, and anti-money laundering alerts."
+      }
+    ],
+    "roadmap": [
+      { "phase": "01", "title": "Interactive Prototype", "progress": "30% Completed", "status": "completed", "detail": "Designed platform UI, built unified profile dashboard, and implemented tailored views for Sales, Marketing, and Compliance/AML." },
+      { "phase": "02", "title": "Data Integration", "progress": "Next Stage", "status": "upcoming", "detail": "Connect authorized banking APIs, consent management workflows, and live data quality pipelines." },
+      { "phase": "03", "title": "AI Models Integration", "progress": "Planned", "status": "upcoming", "detail": "Attach predictive analytics models for smart departmental recommendations and anomaly detection." },
+      { "phase": "04", "title": "Integrated Pilot Launch", "progress": "Planned", "status": "upcoming", "detail": "End-to-end validation, security hardening, performance tuning, and controlled pilot deployment." }
+    ],
+    "techStack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "Recharts v3",
+      "Framer Motion",
+      "GSAP v3",
+      "PostCSS & CSS Variables"
+    ],
+    "assets": {
+      "heroBanner": "/raqamat/amad-hero-banner.png",
+      "amadLogo": "/raqamat/amad-logo.png",
+      "tuwaiqLogo": "/raqamat/tuwaiq-logo-white.png",
+      "alinmaLogo": "/raqamat/alinma-logo-white.png",
+      "architectureDiagram": "/raqamat/raqamat-architecture-diagram.svg",
+      "walkthroughVideo": "/raqamat/demo-walkthrough.mp4",
+      "screenshots": [
+        {
+          "src": "/raqamat/screen-01-main-dashboard.png",
+          "title": "Main Executive Dashboard (لوحة التحكم الرئيسية)",
+          "caption": "Real-time overview of customer profiles, active records, income distribution, and growth telemetry."
+        },
+        {
+          "src": "/raqamat/screen-03-financial-profile.png",
+          "title": "Unified Financial Profile (الملف المالي الموحد)",
+          "caption": "Consolidated client score (85/100), net wealth, monthly obligations, credit rating, and expense analysis."
+        },
+        {
+          "src": "/raqamat/screen-02-customers.png",
+          "title": "Customer Directory & Risk Tiering (قائمة العملاء)",
+          "caption": "Searchable customer matrix surfacing credit scores, risk tiers, and verification status."
+        },
+        {
+          "src": "/raqamat/screen-04-marketing.png",
+          "title": "Marketing Analytics View (قسم التسويق)",
+          "caption": "Targeted campaign segmentation driven by expenditure patterns and income stability."
+        },
+        {
+          "src": "/raqamat/screen-05-sales.png",
+          "title": "Sales Recommendation Funnel (قسم المبيعات)",
+          "caption": "Product eligibility matching, funnel conversion tracking, and customer approval indicators."
+        },
+        {
+          "src": "/raqamat/screen-06-aml-fraud.png",
+          "title": "Compliance & AML Monitoring (مكافحة الاحتيال وغسيل الأموال)",
+          "caption": "Risk score tracking, AML confidence index, fraud probability, and activity heatmap."
+        },
+        {
+          "src": "/raqamat/screen-07-roadmap.png",
+          "title": "Delivery Roadmap (خارطة الطريق)",
+          "caption": "Four-phase rollout plan tracking completed prototype work (30%) through pilot launch."
+        }
+      ]
+    }
+  },
+  "networkLabs": [
+    {
+      "id": "campus-vlan-lab",
+      "category": "Cisco Packet Tracer",
+      "badge": "LAB 01 • PACKET TRACER",
+      "title": "Multi-VLAN Campus & Inter-VLAN Routing",
+      "summary": "Segmented campus switching architecture isolating Admin, Engineering Labs, and Guest zones using 802.1Q trunking, Router-on-a-Stick, and automated DHCP pools.",
+      "diagram": "/raqamat/lab-campus-vlan-topology.svg",
+      "assetRef": "raqamat/lab-campus-vlan-topology.svg",
+      "protocols": ["VLANs", "802.1Q Trunk", "Router-on-a-Stick", "DHCP Relay", "Extended ACL"],
+      "subnets": [
+        { "vlan": "VLAN 10 — Admin & Ops", "cidr": "10.10.10.0/24", "policy": "Full Management Access" },
+        { "vlan": "VLAN 20 — Engineering Labs", "cidr": "10.10.20.0/24", "policy": "Controlled Lab Routing" },
+        { "vlan": "VLAN 30 — Student & Guest", "cidr": "10.10.30.0/24", "policy": "ACL Deny Internal RFC1918" }
+      ],
+      "cliSnippet": [
+        "interface GigabitEthernet0/0/0.10",
+        " encapsulation dot1Q 10",
+        " ip address 10.10.10.1 255.255.255.0",
+        "ip dhcp excluded-address 10.10.10.1 10.10.10.10",
+        "show vlan brief | show ip interface brief"
+      ]
+    },
+    {
+      "id": "ospf-nat-perimeter",
+      "category": "Routing & Switching",
+      "badge": "LAB 02 • ROUTING & ACL",
+      "title": "Enterprise OSPF, NAT Overload & Perimeter ACL",
+      "summary": "Multi-router OSPF Area 0 topology connecting branch offices and an isolated DMZ server zone, enforcing PAT translation and stateful inbound ACL filtering at the ISP edge.",
+      "diagram": "/raqamat/lab-ospf-nat-perimeter.svg",
+      "assetRef": "raqamat/lab-ospf-nat-perimeter.svg",
+      "protocols": ["OSPF Area 0", "PAT / NAT Overload", "Static DMZ NAT", "Extended ACL", "Syslog & NTP"],
+      "subnets": [
+        { "vlan": "WAN Edge Link", "cidr": "203.0.113.0/30", "policy": "Default Route + Inbound ACL" },
+        { "vlan": "DMZ Server Zone", "cidr": "172.16.10.0/28", "policy": "Static NAT (HTTPS/DNS)" },
+        { "vlan": "Branch LANs (R2/R3)", "cidr": "192.168.10-20.0/24", "policy": "OSPF Dynamic Failover" }
+      ],
+      "cliSnippet": [
+        "router ospf 1",
+        " network 192.168.10.0 0.0.0.255 area 0",
+        " default-information originate",
+        "ip nat inside source list 10 interface G0/0/1 overload",
+        "show ip ospf neighbor | show ip nat translations"
+      ]
+    },
+    {
+      "id": "cloud-zero-trust",
+      "category": "Cloud & Security",
+      "badge": "ARCHITECTURE 03 • CLOUD & SECURITY",
+      "title": "Hybrid Cloud VPC & Zero-Trust Segmentation",
+      "summary": "Reference cloud security design bridging on-premises identity over IPSec IKEv2 VPN into tiered VPC subnets—separating WAF ingress, private mTLS APIs, and SIEM telemetry.",
+      "diagram": "/raqamat/lab-cloud-zero-trust.svg",
+      "assetRef": "raqamat/lab-cloud-zero-trust.svg",
+      "protocols": ["IPSec IKEv2", "VPC Micro-Segmentation", "WAF / DDoS Edge", "mTLS & RBAC", "SIEM Flow Logs"],
+      "subnets": [
+        { "vlan": "Public DMZ Ingress", "cidr": "10.50.1.0/24", "policy": "HTTPS 443 + WAF Rate Limit" },
+        { "vlan": "Private Consent & API", "cidr": "10.50.20.0/24", "policy": "No Public IP • mTLS Only" },
+        { "vlan": "Security & SIEM Zone", "cidr": "10.50.99.0/24", "policy": "Immutable Audit & Flow Logs" }
+      ],
+      "cliSnippet": [
+        "# Security Group & Route Policy Blueprint",
+        "ingress: allow tcp/443 from waf-sg -> api-consent-sg",
+        "egress:  allow tcp/5432 from api-consent-sg -> vault-tier",
+        "tunnel:  ipsec-ikev2 sha256 aes-256-gcm -> on-prem-idp"
+      ]
+    }
+  ],
+  "educationAndMilestones": [
+    {
+      "period": "Current • Undergraduate",
+      "title": "Computer Networks — Najran University",
+      "subtitle": "Academic Focus in Networking, Cloud Computing & Cybersecurity",
+      "description": "Building deep expertise in TCP/IP protocols, routing and switching, network simulation with Cisco Packet Tracer, and modern IT & cloud infrastructure practices."
+    },
+    {
+      "period": "2026 • National Hackathon",
+      "title": "Amad Hackathon — Tuwaiq Academy & Alinma Bank",
+      "subtitle": "Team Raqmat (فريق رقمات) • Smart Financial Identity",
+      "description": "Collaborated on designing and building an Open Banking & AI consent-driven financial identity prototype featuring unified risk/credit profiles and department-tailored banking dashboards."
+    },
+    {
+      "period": "Career Trajectory",
+      "title": "Networking, Cloud & Cybersecurity Engineering",
+      "subtitle": "Ready for Internships, Lab Collaborations & Entry-Level Roles",
+      "description": "Highly motivated to apply strong packet-level networking foundations, simulation experience, and security-first thinking in enterprise IT and cloud environments."
+    }
+  ]
+}

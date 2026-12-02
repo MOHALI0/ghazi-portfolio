@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" fill="none">
+  <rect width="1120" height="560" rx="20" fill="#F4F4F4"/>
+  <rect x="16" y="16" width="1088" height="528" rx="16" fill="#FFFFFF" stroke="#018790" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <!-- Subtle architectural grid -->
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#005461" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#018790"/>
+    </marker>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00B7B5"/>
+    </marker>
+  </defs>
+  <rect x="16" y="16" width="1088" height="528" rx="16" fill="url(#grid)"/>
+
+  <!-- Header bar -->
+  <rect x="36" y="34" width="1048" height="54" rx="10" fill="#005461"/>
+  <text x="56" y="66" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" letter-spacing="0.4">SMART FINANCIAL IDENTITY — CONSENT-FIRST DATA &amp; AI ARCHITECTURE</text>
+  <rect x="854" y="47" width="212" height="28" rx="14" fill="#018790"/>
+  <text x="960" y="65" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">OPEN BANKING + AI CORE</text>
+
+  <!-- Column 1: Data Sources -->
+  <text x="44" y="122" fill="#018790" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.2">01 / AUTHORIZED DATA SOURCES</text>
+  <rect x="44" y="136" width="224" height="82" rx="10" fill="#F4F4F4" stroke="#018790" stroke-width="1.5"/>
+  <text x="60" y="162" fill="#005461" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Customer-Provided Data</text>
+  <text x="60" y="182" fill="#334155" font-family="system-ui, sans-serif" font-size="11.5">Profile, income declarations</text>
+  <text x="60" y="199" fill="#018790" font-family="ui-monospace, monospace" font-size="10.5">Verified onboarding input</text>
+
+  <rect x="44" y="230" width="224" height="82" rx="10" fill="#F4F4F4" stroke="#018790" stroke-width="1.5"/>
+  <text x="60" y="256" fill="#005461" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Open Banking Feeds</text>
+  <text x="60" y="276" fill="#334155" font-family="system-ui, sans-serif" font-size="11.5">Shared with explicit consent</text>
+  <text x="60" y="293" fill="#018790" font-family="ui-monospace, monospace" font-size="10.5">Account balances &amp; cashflow</text>
+
+  <rect x="44" y="324" width="224" height="82" rx="10" fill="#F4F4F4" stroke="#018790" stroke-width="1.5"/>
+  <text x="60" y="350" fill="#005461" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Credit &amp; SIMAH (سمة)</text>
+  <text x="60" y="370" fill="#334155" font-family="system-ui, sans-serif" font-size="11.5">Authorized credit integration</text>
+  <text x="60" y="387" fill="#018790" font-family="ui-monospace, monospace" font-size="10.5">Credit rating &amp; obligations</text>
+
+  <rect x="44" y="418" width="224" height="82" rx="10" fill="#F4F4F4" stroke="#00B7B5" stroke-width="1.5"/>
+  <text x="60" y="444" fill="#005461" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">AI Analytical Signals</text>
+  <text x="60" y="464" fill="#334155" font-family="system-ui, sans-serif" font-size="11.5">Derived behavioral indicators</text>
+  <text x="60" y="481" fill="#018790" font-family="ui-monospace, monospace" font-size="10.5">Predictive risk scoring</text>
+
+  <!-- Connector lines col 1 -> col 2 -->
+  <path d="M 268 177 L 318 235" stroke="#018790" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+  <path d="M 268 271 L 318 282" stroke="#018790" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+  <path d="M 268 365 L 318 338" stroke="#018790" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+  <path d="M 268 459 L 318 395" stroke="#00B7B5" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
+
+  <!-- Column 2: Data Processing & Governance -->
+  <text x="322" y="122" fill="#018790" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.2">02 / PROCESSING &amp; PRIVACY</text>
+  <rect x="322" y="136" width="226" height="364" rx="14" fill="#005461"/>
+  <text x="342" y="168" fill="#00B7B5" font-family="ui-monospace, monospace" font-size="11" font-weight="700">CONSENT &amp; SANITIZATION</text>
+
+  <rect x="340" y="186" width="190" height="64" rx="8" fill="#FFFFFF" fill-opacity="0.1" stroke="#00B7B5" stroke-opacity="0.5"/>
+  <text x="354" y="210" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">1. Validation</text>
+  <text x="354" y="230" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="11">Completeness &amp; schema integrity</text>
+
+  <rect x="340" y="262" width="190" height="64" rx="8" fill="#FFFFFF" fill-opacity="0.1" stroke="#00B7B5" stroke-opacity="0.5"/>
+  <text x="354" y="286" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">2. Deduplication</text>
+  <text x="354" y="306" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="11">Remove redundant records</text>
+
+  <rect x="340" y="338" width="190" height="64" rx="8" fill="#FFFFFF" fill-opacity="0.1" stroke="#00B7B5" stroke-opacity="0.5"/>
+  <text x="354" y="362" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">3. Standardization</text>
+  <text x="354" y="382" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="11">Unified financial data format</text>
+
+  <rect x="340" y="414" width="190" height="64" rx="8" fill="#018790"/>
+  <text x="354" y="438" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">4. AI Preparation</text>
+  <text x="354" y="458" fill="#F4F4F4" font-family="system-ui, sans-serif" font-size="11">Feature tagging &amp; indicators</text>
+
+  <!-- Connector Col 2 -> Col 3 -->
+  <path d="M 548 318 L 598 318" stroke="#00B7B5" stroke-width="2.5" marker-end="url(#arrowCyan)"/>
+
+  <!-- Column 3: Unified Identity Core -->
+  <text x="604" y="122" fill="#018790" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.2">03 / UNIFIED IDENTITY</text>
+  <rect x="604" y="168" width="212" height="300" rx="14" fill="#F4F4F4" stroke="#005461" stroke-width="2"/>
+  <rect x="620" y="186" width="180" height="34" rx="8" fill="#018790"/>
+  <text x="710" y="208" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Unified Financial Profile</text>
+
+  <rect x="620" y="236" width="180" height="44" rx="8" fill="#FFFFFF" stroke="#018790" stroke-opacity="0.35"/>
+  <text x="634" y="256" fill="#005461" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Income &amp; Cashflow</text>
+  <text x="634" y="271" fill="#475569" font-family="ui-monospace, monospace" font-size="10">Monthly net + stability</text>
+
+  <rect x="620" y="290" width="180" height="44" rx="8" fill="#FFFFFF" stroke="#018790" stroke-opacity="0.35"/>
+  <text x="634" y="310" fill="#005461" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Active Obligations</text>
+  <text x="634" y="325" fill="#475569" font-family="ui-monospace, monospace" font-size="10">DBR &amp; commitments ratio</text>
+
+  <rect x="620" y="344" width="180" height="44" rx="8" fill="#FFFFFF" stroke="#018790" stroke-opacity="0.35"/>
+  <text x="634" y="364" fill="#005461" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Credit &amp; Risk Rating</text>
+  <text x="634" y="379" fill="#475569" font-family="ui-monospace, monospace" font-size="10">Score: 85/100 • Low Risk</text>
+
+  <rect x="620" y="402" width="180" height="48" rx="8" fill="#005461"/>
+  <text x="710" y="424" text-anchor="middle" fill="#00B7B5" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">ZERO DUPLICATE ENTRY</text>
+  <text x="710" y="440" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11">Consent-Controlled Access</text>
+
+  <!-- Connector Col 3 -> Col 4 -->
+  <path d="M 816 240 L 866 177" stroke="#018790" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+  <path d="M 816 292 L 866 271" stroke="#018790" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+  <path d="M 816 344 L 866 365" stroke="#018790" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+  <path d="M 816 396 L 866 459" stroke="#00B7B5" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
+
+  <!-- Column 4: Department Dashboards -->
+  <text x="870" y="122" fill="#018790" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.2">04 / ROLE-BASED VIEWS</text>
+
+  <rect x="870" y="136" width="206" height="82" rx="10" fill="#FFFFFF" stroke="#005461" stroke-width="1.5"/>
+  <circle cx="890" cy="160" r="6" fill="#00B7B5"/>
+  <text x="904" y="164" fill="#005461" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Sales Department</text>
+  <text x="886" y="185" fill="#334155" font-family="system-ui, sans-serif" font-size="11">Product eligibility &amp; fast-track</text>
+  <text x="886" y="201" fill="#018790" font-family="ui-monospace, monospace" font-size="10">Conversion funnel analytics</text>
+
+  <rect x="870" y="230" width="206" height="82" rx="10" fill="#FFFFFF" stroke="#005461" stroke-width="1.5"/>
+  <circle cx="890" cy="254" r="6" fill="#018790"/>
+  <text x="904" y="258" fill="#005461" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Marketing Team</text>
+  <text x="886" y="279" fill="#334155" font-family="system-ui, sans-serif" font-size="11">Personalized tailored offers</text>
+  <text x="886" y="295" fill="#018790" font-family="ui-monospace, monospace" font-size="10">Behavioral segmentation</text>
+
+  <rect x="870" y="324" width="206" height="82" rx="10" fill="#FFFFFF" stroke="#005461" stroke-width="1.5"/>
+  <circle cx="890" cy="348" r="6" fill="#005461"/>
+  <text x="904" y="352" fill="#005461" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Risk Management</text>
+  <text x="886" y="373" fill="#334155" font-family="system-ui, sans-serif" font-size="11">Capacity &amp; credit exposure</text>
+  <text x="886" y="389" fill="#018790" font-family="ui-monospace, monospace" font-size="10">Real-time stress indicators</text>
+
+  <rect x="870" y="418" width="206" height="82" rx="10" fill="#005461"/>
+  <circle cx="890" cy="442" r="6" fill="#00B7B5"/>
+  <text x="904" y="446" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Fraud &amp; AML Unit</text>
+  <text x="886" y="467" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="11">Anomaly &amp; pattern detection</text>
+  <text x="886" y="483" fill="#00B7B5" font-family="ui-monospace, monospace" font-size="10">Compliance monitoring</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" fill="none">
+  <rect width="900" height="480" rx="16" fill="#F4F4F4"/>
+  <rect x="14" y="14" width="872" height="452" rx="12" fill="#FFFFFF" stroke="#018790" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <rect x="30" y="28" width="840" height="44" rx="8" fill="#005461"/>
+  <text x="48" y="55" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700">CISCO PACKET TRACER LAB 02 — ENTERPRISE OSPF, NAT &amp; PERIMETER ACL</text>
+  <text x="852" y="55" text-anchor="end" fill="#00B7B5" font-family="ui-monospace, monospace" font-size="11" font-weight="700">OSPF AREA 0 • PAT</text>
+
+  <!-- ISP Cloud -->
+  <rect x="44" y="185" width="150" height="92" rx="14" fill="#F4F4F4" stroke="#018790" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="119" y="220" text-anchor="middle" fill="#005461" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">ISP / WAN</text>
+  <text x="119" y="242" text-anchor="middle" fill="#334155" font-family="ui-monospace, monospace" font-size="11">203.0.113.0/30</text>
+  <text x="119" y="260" text-anchor="middle" fill="#018790" font-family="ui-monospace, monospace" font-size="10">Default Route 0/0</text>
+
+  <line x1="194" y1="231" x2="262" y2="231" stroke="#00B7B5" stroke-width="3"/>
+
+  <!-- Edge Firewall / NAT Router -->
+  <rect x="262" y="168" width="194" height="126" rx="12" fill="#005461"/>
+  <text x="359" y="198" text-anchor="middle" fill="#00B7B5" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">PERIMETER EDGE (R1)</text>
+  <text x="359" y="220" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">NAT Overload (PAT)</text>
+  <text x="359" y="241" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="11">+ Extended Inbound ACL</text>
+  <rect x="284" y="256" width="150" height="22" rx="4" fill="#018790"/>
+  <text x="359" y="271" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, monospace" font-size="10">OSPF Area 0 ASBR</text>
+
+  <!-- OSPF Mesh -->
+  <line x1="456" y1="205" x2="544" y2="145" stroke="#018790" stroke-width="2.5"/>
+  <line x1="456" y1="255" x2="544" y2="320" stroke="#018790" stroke-width="2.5"/>
+  <line x1="634" y1="184" x2="634" y2="280" stroke="#00B7B5" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <!-- Router R2 -->
+  <rect x="544" y="106" width="180" height="78" rx="10" fill="#018790"/>
+  <text x="634" y="135" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Branch Router R2</text>
+  <text x="634" y="155" text-anchor="middle" fill="#F4F4F4" font-family="ui-monospace, monospace" font-size="10.5">192.168.10.0/24</text>
+  <text x="634" y="171" text-anchor="middle" fill="#00B7B5" font-family="ui-monospace, monospace" font-size="10">OSPF Neighbor Full</text>
+
+  <!-- Router R3 -->
+  <rect x="544" y="280" width="180" height="78" rx="10" fill="#018790"/>
+  <text x="634" y="309" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Branch Router R3</text>
+  <text x="634" y="329" text-anchor="middle" fill="#F4F4F4" font-family="ui-monospace, monospace" font-size="10.5">192.168.20.0/24</text>
+  <text x="634" y="345" text-anchor="middle" fill="#00B7B5" font-family="ui-monospace, monospace" font-size="10">Redundant Failover</text>
+
+  <!-- DMZ & Telemetry Box -->
+  <rect x="262" y="340" width="194" height="96" rx="10" fill="#F4F4F4" stroke="#00B7B5" stroke-width="1.5"/>
+  <text x="359" y="368" text-anchor="middle" fill="#005461" font-family="system-ui, sans-serif" font-size="13" font-weight="700">DMZ Server Zone</text>
+  <text x="359" y="388" text-anchor="middle" fill="#334155" font-family="ui-monospace, monospace" font-size="11">172.16.10.0/28</text>
+  <text x="359" y="408" text-anchor="middle" fill="#018790" font-family="system-ui, sans-serif" font-size="11">DNS / HTTPS Static NAT</text>
+  <line x1="359" y1="294" x2="359" y2="340" stroke="#00B7B5" stroke-width="2"/>
+
+  <!-- End Host Blocks -->
+  <rect x="756" y="106" width="104" height="78" rx="8" fill="#F4F4F4" stroke="#018790"/>
+  <text x="808" y="140" text-anchor="middle" fill="#005461" font-family="system-ui, sans-serif" font-size="12" font-weight="700">HQ LAN</text>
+  <text x="808" y="160" text-anchor="middle" fill="#334155" font-family="ui-monospace, monospace" font-size="10">DHCP Pool</text>
+  <line x1="724" y1="145" x2="756" y2="145" stroke="#018790" stroke-width="2"/>
+
+  <rect x="756" y="280" width="104" height="78" rx="8" fill="#F4F4F4" stroke="#018790"/>
+  <text x="808" y="314" text-anchor="middle" fill="#005461" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Ops LAN</text>
+  <text x="808" y="334" text-anchor="middle" fill="#334155" font-family="ui-monospace, monospace" font-size="10">Syslog + NTP</text>
+  <line x1="724" y1="319" x2="756" y2="319" stroke="#018790" stroke-width="2"/>
+</svg>

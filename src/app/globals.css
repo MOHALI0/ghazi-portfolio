@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-teal-deep: #005461;
+  --color-teal-mid: #018790;
+  --color-cyan-highlight: #00B7B5;
+  --color-surface-light: #F4F4F4;
+  --color-surface-white: #FFFFFF;
+  --color-ink-primary: #0F172A;
+
+  --font-sans: var(--font-plus-jakarta), var(--font-ibm-arabic), system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-space-grotesk), var(--font-ibm-arabic), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F4F4F4;
+  color: #0F172A;
+  font-family: var(--font-plus-jakarta), var(--font-ibm-arabic), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.bg-network-grid {
+  background-image:
+    linear-gradient(to right, rgba(0, 84, 97, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 84, 97, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.bg-dark-grid {
+  background-image:
+    linear-gradient(to right, rgba(0, 183, 181, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 183, 181, 0.09) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+::selection {
+  background-color: #00B7B5;
+  color: #005461;
+}
